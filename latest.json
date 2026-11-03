@@ -1,19 +1,19 @@
 {
-	"version": "1.12.6",
-	"notes": "Langflow Desktop 1.12.6",
-	"pub_date": "2026-10-14T13:36:02Z",
+	"version": "1.13.0",
+	"notes": "Langflow Desktop 1.13.0",
+	"pub_date": "2026-10-26T12:25:27Z",
 	"platforms": {
 		"darwin-aarch64": {
-			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR0ZZRyttWUxxOEdkY093eDBaTXdMUmU4MWhlcDhBTzVWclI5SGxFL044MVZMaW83V0ord2VZL1RyOHJvV3Erb0hNNHhPaUlrcWpFQ1VBeXNHVGFwU2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxOTgxODA1CWZpbGU6TGFuZ2Zsb3cgLmFwcC50YXIuZ3oKK0N1WWRLbHE2Zm12R1lLa21vSzQvWmZ1SXBwWjE5TllJWmI2YUpWa3hmQ1FLNlNxM0hYN1U0VXFvWEJsd3FDT2hjR0NVU3V5NzhRaWNqV0xYcmNUQ1E9PQo=",
-			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.12.6/macOS/Langflow.app.tar.gz"
+			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR0FWTVZhaFRpbHliUXliNG9JcWFseE1UUHcxTGJPb212WkR3blg2a05MZHJzend0bmRRWmxPWGVvYWtZbmtrZ25HdlF3RG1ldUc4WWhIUlJ3eGkxWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMDE1NDk4CWZpbGU6TGFuZ2Zsb3cgLmFwcC50YXIuZ3oKajhOcHVtbkF5cDUveE51dVp5S3o5a2ZVMDlGbGk0QXJYMWJDeGxaS1JFVStKdnZ4M3pIcnhLZ3kyMmVydkViaHRldm45SWllRlU3c3FEbTQrTFRsREE9PQo=",
+			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.13.0/macOS/Langflow.app.tar.gz"
 		},
 		"darwin-x86_64": {
-			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR0xKaTFGYUxudmsvZm0rNkhpNFRON0FvbUxsMWwrUHZSTGY3SmgzZWV5WFR6TUtnTG1DR3RhR0VkWnFBckk1QllZdlNCNnVnMVNoMEc4dTVla0ZSZ1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxOTgxOTA2CWZpbGU6TGFuZ2Zsb3cgLmFwcC50YXIuZ3oKMmxpM0xoNTVESVMxbTY3WFdrc1hwTCtRQVJuc2hlQ0dnaENDLyt3QlZBQ1ppSzdHbjhhWEQxYm84SEJZOXpmeHlwUVN3aVdyeWxhVXBzMUpLdGhPQXc9PQo=",
-			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.12.6/macOS-x86_64/Langflow.app.tar.gz"
+			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR1BudEVWQ3FYbjNQVStidUU3QXdaRFI5ZFpDeGNaTk5SVE5lNkFKVERMZ283VFEza3NHYkVmNUJCSFdJM2FrbzE1U2RCdFdSSUU4NFNyOUZIR1dGU2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMDE1NjQ0CWZpbGU6TGFuZ2Zsb3cgLmFwcC50YXIuZ3oKQkNIdVFoU3AxdUhnNnBDbW5BWG4vTUpZelNzbUxXVFdmamhIMGpxYUtSYkN1dXpRdTNqTVNVYnhWOGFQRFkvRUhOVjdBR1E4bHplTmNUbVRaNTcrQ3c9PQo=",
+			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.13.0/macOS-x86_64/Langflow.app.tar.gz"
 		},
 		"windows-x86_64": {
-			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR0FQNWt3QWEyVE5yMWpqSG9pUUF1OW4vUDNGdmQwcXpCQS9HMUdCR3VKSkpsMDlGU2ZrWGRUeGxSdmVLbWIyTTlxQWk0UTZwdHhabkpRV09kS1VkQ3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxOTgzODU3CWZpbGU6TGFuZ2Zsb3cgXzEuMTIuNl94NjRfZW4tVVMubXNpClZ5dEFwcllPUDQrZDFxT2NRc3ltcHJxRzRxVzBaUGpRM05aZWJaY1pOMEo3UmxHRHo2SnJCajJEeHdkK1B3eU5DK3RoMmhpMnlzWjlqOEFxNnFFZkFnPT0K",
-			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.12.6/windows/Langflow_1.12.6_x64_en-US.msi"
+			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXlMM3JBMTEyR0VtRVhSdnV2OG9TWUVIU1d0ZmdJbWNKcCswYWgvVFpRbS9meThiZERwTWlJOWs1TDJTS3lQTzBRZ2c0M3dUNXZIY2VyakZEV1hrQkVyTEFrTzFKT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMDE2Nzg4CWZpbGU6TGFuZ2Zsb3cgXzEuMTMuMF94NjRfZW4tVVMubXNpCnRpTGFwaHFwUncyVG5rcXhlUG4rMSt3ZjhMRzhxR3lBOW9xd3ZSVVdUR2VhdzhzTjJYbGFKUk5HYXB6TGVHSTBKbWhOMXMvQnFLdGFOeWJLTU9RekNBPT0K",
+			"url": "https://media.githubusercontent.com/media/langflow-ai/desktop-updates/RELEASE/releases/v1.13.0/windows/Langflow_1.13.0_x64_en-US.msi"
 		}
 	}
 }
