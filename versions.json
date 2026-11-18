@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "name": "1.13.3",
+      "description": "",
+      "url": "https://github.com/langflow-ai/langflow-desktop/releases/tag/1.13.3",
+      "date": "2026/11/18",
+      "signature": "N/A"
+    },
+    {
       "name": "1.13.0",
       "description": "",
       "url": "https://github.com/langflow-ai/langflow-desktop/releases/tag/1.13.0",
